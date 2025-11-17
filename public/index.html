@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Data Visualization</title>
+    <link rel="stylesheet" href="/css/styles.css">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🍎 Food Data Visualization</h1>
+            <p class="subtitle">Interactive D3.js Charts</p>
+        </header>
+
+        <!-- Section 10: Pie Chart -->
+        <section class="viz-section">
+            <h2>10. Pie Chart - Food by Amount Range</h2>
+            <div class="input-group">
+                <label>Minimum Amount:</label>
+                <input type="number" id="pie-min" value="5" min="0">
+                
+                <label>Maximum Amount:</label>
+                <input type="number" id="pie-max" value="20" min="0">
+                
+                <button onclick="generatePieChart()" class="btn-primary">Generate Pie Chart</button>
+            </div>
+            <div id="pie-chart" class="chart-container"></div>
+        </section>
+
+        <!-- Section 11: Bar Chart -->
+        <section class="viz-section">
+            <h2>11. Vertical Bar Chart - Food by Amount Range</h2>
+            <div class="input-group">
+                <label>Minimum Amount:</label>
+                <input type="number" id="bar-min" value="5" min="0">
+                
+                <label>Maximum Amount:</label>
+                <input type="number" id="bar-max" value="20" min="0">
+                
+                <button onclick="generateBarChart()" class="btn-primary">Generate Bar Chart</button>
+            </div>
+            <div id="bar-chart" class="chart-container"></div>
+        </section>
+
+        <!-- Section 12: Scatter Plot -->
+        <section class="viz-section">
+            <h2>12. Scatter Plot - Custom Points</h2>
+            <div class="input-group">
+                <p>Enter up to 10 points (X, Y, Color):</p>
+                <p class="note">X and Y: 0-499 | Color: 1=Green, 2=Black, 3=Red</p>
+                
+                <div id="point-inputs">
+                    <!-- Points will be added dynamically -->
+                </div>
+                
+                <button onclick="addPointInput()" class="btn-secondary">Add Point</button>
+                <button onclick="generateScatterPlot()" class="btn-primary">Generate Scatter Plot</button>
+                <button onclick="clearPoints()" class="btn-secondary">Clear All</button>
+            </div>
+            <div id="scatter-chart" class="chart-container"></div>
+        </section>
+
+        <footer>
+            <p>Food Data Visualization Assignment</p>
+        </footer>
+    </div>
+
+    <script src="/js/visualizations.js"></script>
+    <script src="/js/app.js"></script>
+</body>
+</html>

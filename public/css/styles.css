@@ -1,0 +1,284 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 1.1em;
+    opacity: 0.9;
+}
+
+/* Sections */
+.viz-section {
+    padding: 40px;
+    border-bottom: 2px solid #e9ecef;
+}
+
+.viz-section:last-of-type {
+    border-bottom: none;
+}
+
+.viz-section h2 {
+    color: #495057;
+    margin-bottom: 20px;
+    font-size: 1.8em;
+}
+
+/* Input Groups */
+.input-group {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: center;
+}
+
+.input-group label {
+    font-weight: 600;
+    color: #495057;
+}
+
+.input-group input[type="number"] {
+    padding: 10px;
+    border: 2px solid #dee2e6;
+    border-radius: 8px;
+    width: 100px;
+    font-size: 1em;
+}
+
+.input-group input[type="number"]:focus {
+    outline: none;
+    border-color: #667eea;
+}
+
+.input-group p {
+    width: 100%;
+    margin: 0;
+    color: #495057;
+}
+
+.note {
+    font-size: 0.9em;
+    color: #6c757d;
+    font-style: italic;
+}
+
+/* Point Inputs */
+#point-inputs {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.point-input-row {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.point-input-row input {
+    padding: 8px;
+    border: 2px solid #dee2e6;
+    border-radius: 6px;
+    width: 80px;
+    font-size: 0.95em;
+}
+
+.point-input-row button {
+    padding: 6px 12px;
+    background: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9em;
+}
+
+.point-input-row button:hover {
+    background: #c82333;
+}
+
+/* Buttons */
+button {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+.btn-secondary {
+    background: #6c757d;
+    color: white;
+}
+
+.btn-secondary:hover {
+    background: #5a6268;
+}
+
+/* Chart Containers */
+.chart-container {
+    min-height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.chart-container svg {
+    display: block;
+    margin: 0 auto;
+}
+
+/* D3 Chart Styles */
+.pie-slice {
+    stroke: white;
+    stroke-width: 2px;
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+
+.pie-slice:hover {
+    opacity: 0.8;
+}
+
+.slice-label {
+    font-size: 14px;
+    font-weight: 600;
+    fill: #333;
+    pointer-events: none;
+}
+
+.slice-value {
+    font-size: 13px;
+    font-weight: 700;
+    fill: white;
+    pointer-events: none;
+}
+
+.bar {
+    fill: green;
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+
+.bar:hover {
+    opacity: 0.7;
+}
+
+.bar-label-inside {
+    font-size: 14px;
+    font-weight: 600;
+    fill: white;
+    pointer-events: none;
+}
+
+.bar-label-outside {
+    font-size: 14px;
+    font-weight: 600;
+    fill: #333;
+    pointer-events: none;
+}
+
+.scatter-point {
+    cursor: pointer;
+    transition: r 0.3s;
+}
+
+.scatter-point:hover {
+    r: 8;
+}
+
+.axis line,
+.axis path {
+    stroke: #999;
+    stroke-width: 1px;
+}
+
+.axis text {
+    font-size: 12px;
+    fill: #666;
+}
+
+.axis-label {
+    font-size: 14px;
+    font-weight: 600;
+    fill: #333;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #f8f9fa;
+    color: #6c757d;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 1.8em;
+    }
+    
+    .viz-section {
+        padding: 20px;
+    }
+    
+    .input-group {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .input-group input[type="number"],
+    button {
+        width: 100%;
+    }
+}

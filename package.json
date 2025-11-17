@@ -1,0 +1,19 @@
+{
+  "name": "food-visualization",
+  "version": "1.0.0",
+  "description": "Food Data Visualization with D3.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["visualization", "d3js", "food", "cloud"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
